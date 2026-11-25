@@ -31,7 +31,7 @@ We are **Luwes IT**, the engineering team at **[Luwes Inovasi Mandiri](https://l
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg" />
-    <img alt="Bloom Stand file — team, location, ability and contact" src="./assets/neofetch-dark.svg" width="100%" />
+    <img alt="Bloom Stand file — team, location and ability" src="./assets/neofetch-dark.svg" width="100%" />
   </picture>
 </div>
 

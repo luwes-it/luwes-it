@@ -31,10 +31,8 @@
   <text class="small" x="356" y="37" font-size="14" fill="#A6E3A1">STAND USER</text>
   <text class="display" x="356" y="71" font-size="32" fill="#F8FAFC">Luwes Inovasi Mandiri</text>
   <path d="M356 86H852" fill="none" stroke="#D4AF6A" stroke-width="1"/>
-  <text class="small" x="356" y="114" font-size="14" fill="#A6E3A1">BASE</text>
-  <text class="body" x="470" y="114" font-size="17" fill="#F8FAFC">Indonesia · UTC+7</text>
-  <text class="small" x="356" y="146" font-size="14" fill="#A6E3A1">ABILITY</text>
-  <text class="body" x="470" y="146" font-size="17" fill="#F8FAFC">Growing ideas into adaptable digital products</text>
-  <text class="small" x="356" y="178" font-size="14" fill="#A6E3A1">CONTACT</text>
-  <text class="body" x="470" y="178" font-size="17" fill="#F8FAFC">luwes-it@luwesinovasimandiri.com</text>
+  <text class="small" x="356" y="125" font-size="14" fill="#A6E3A1">BASE</text>
+  <text class="body" x="470" y="125" font-size="17" fill="#F8FAFC">Indonesia · UTC+7</text>
+  <text class="small" x="356" y="164" font-size="14" fill="#A6E3A1">ABILITY</text>
+  <text class="body" x="470" y="164" font-size="17" fill="#F8FAFC">Growing ideas into adaptable digital products</text>
 </svg>
