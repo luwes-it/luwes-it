@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 104" width="880" height="104" shape-rendering="crispEdges">
+  <defs>
+    <style>
+      .mono { font-family: 'Courier New', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .tw { animation: tw 2.8s ease-in-out infinite; }
+      @keyframes tw { 0%, 100% { opacity: 0.38; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="872" height="96" fill="#C69749"/>
+  <rect x="8" y="8" width="864" height="88" fill="#FFFFFF"/>
+
+  <!-- Botanical Wave Silhouette -->
+  <path d="M8 62 Q 220 34, 440 58 T 872 48 L 872 80 L 8 80 Z" fill="#DBEAFE" shape-rendering="geometricPrecision"/>
+  <path d="M8 70 Q 260 52, 520 72 T 872 64 L 872 80 L 8 80 Z" fill="#DCFCE7" shape-rendering="geometricPrecision"/>
+
+  <!-- Meadow Pixel Strip -->
+  <rect x="8" y="78" width="864" height="6" fill="#4ADE80"/>
+  <rect x="8" y="84" width="864" height="5" fill="#22C55E"/>
+  <rect x="8" y="89" width="864" height="7" fill="#8B5E3C"/>
+
+  <!-- Sprouts & Celestial Stars -->
+  <g><rect x="49" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="52" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="58" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="61" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="46" y="64" width="3" height="3" fill="#4ADE80"/>
+      <rect x="49" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="52" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="55" y="64" width="3" height="3" fill="#4ADE80"/>
+      <rect x="58" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="61" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="64" y="64" width="3" height="3" fill="#4ADE80"/>
+      <rect x="49" y="67" width="3" height="3" fill="#4ADE80"/>
+      <rect x="52" y="67" width="3" height="3" fill="#22C55E"/>
+      <rect x="55" y="67" width="3" height="3" fill="#4ADE80"/>
+      <rect x="58" y="67" width="3" height="3" fill="#22C55E"/>
+      <rect x="61" y="67" width="3" height="3" fill="#4ADE80"/>
+      <rect x="55" y="70" width="3" height="3" fill="#22C55E"/>
+      <rect x="55" y="73" width="3" height="3" fill="#22C55E"/>
+      <rect x="52" y="76" width="3" height="3" fill="#6E472B"/>
+      <rect x="55" y="76" width="3" height="3" fill="#22C55E"/>
+      <rect x="58" y="76" width="3" height="3" fill="#6E472B"/>
+      <rect x="49" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="52" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="55" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="58" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="61" y="79" width="3" height="3" fill="#6E472B"/><rect x="815" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="818" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="824" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="827" y="61" width="3" height="3" fill="#4ADE80"/>
+      <rect x="812" y="64" width="3" height="3" fill="#4ADE80"/>
+      <rect x="815" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="818" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="821" y="64" width="3" height="3" fill="#4ADE80"/>
+      <rect x="824" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="827" y="64" width="3" height="3" fill="#22C55E"/>
+      <rect x="830" y="64" width="3" height="3" fill="#4ADE80"/>
+      <rect x="815" y="67" width="3" height="3" fill="#4ADE80"/>
+      <rect x="818" y="67" width="3" height="3" fill="#22C55E"/>
+      <rect x="821" y="67" width="3" height="3" fill="#4ADE80"/>
+      <rect x="824" y="67" width="3" height="3" fill="#22C55E"/>
+      <rect x="827" y="67" width="3" height="3" fill="#4ADE80"/>
+      <rect x="821" y="70" width="3" height="3" fill="#22C55E"/>
+      <rect x="821" y="73" width="3" height="3" fill="#22C55E"/>
+      <rect x="818" y="76" width="3" height="3" fill="#6E472B"/>
+      <rect x="821" y="76" width="3" height="3" fill="#22C55E"/>
+      <rect x="824" y="76" width="3" height="3" fill="#6E472B"/>
+      <rect x="815" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="818" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="821" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="824" y="79" width="3" height="3" fill="#6E472B"/>
+      <rect x="827" y="79" width="3" height="3" fill="#6E472B"/></g>
+  <g><polygon class="tw" points="122.0,24.5 124.2,29.8 129.5,32.0 124.2,34.2 122.0,39.5 119.8,34.2 114.5,32.0 119.8,29.8" fill="#B45309" shape-rendering="geometricPrecision"/><polygon class="tw" points="758.0,24.5 760.2,29.8 765.5,32.0 760.2,34.2 758.0,39.5 755.8,34.2 750.5,32.0 755.8,29.8" fill="#B45309" shape-rendering="geometricPrecision"/><polygon class="tw" points="164.0,43.5 165.4,46.6 168.5,48.0 165.4,49.4 164.0,52.5 162.6,49.4 159.5,48.0 162.6,46.6" fill="#0284C7" shape-rendering="geometricPrecision"/><polygon class="tw" points="716.0,43.5 717.4,46.6 720.5,48.0 717.4,49.4 716.0,52.5 714.6,49.4 711.5,48.0 714.6,46.6" fill="#15803D" shape-rendering="geometricPrecision"/></g>
+
+  <!-- Sign-off -->
+  <text x="440" y="34" text-anchor="middle" class="mono" font-family="Courier New, monospace" font-size="12.5" font-weight="700" fill="#B45309" letter-spacing="1.4">✦ AD ASTRA ABYSSOSQUE! • CRAFTED BY LUWES IT ✦</text>
+  <text x="440" y="53" text-anchor="middle" class="mono" font-family="Courier New, monospace" font-size="11" fill="#334155" letter-spacing="0.4">Luwes Inovasi Mandiri  •  May your ideas bloom in our digital garden!</text>
+</svg>
