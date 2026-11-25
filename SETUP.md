@@ -1,11 +1,6 @@
 # 🚀 Panduan Pasang Desain Profil GitHub `luwes-it`
 
-Folder ini berisi desain profil GitHub **Luwes IT (`luwes-it`)** yang memadukan seluruh konsep pilihan Anda secara harmonis:
-- **✦ Fantasy RPG ala Genshin Impact**: Bingkai emas *Celestial*, kristal *Primogem* melayang, bintang 4-sudut (`✦`), *Constellation* di kartu lab, HUD `AR 60 · WL 8 · ★★★★★ · BLOOM RESONANCE` (**Dendro 🌱 × Hydro 💧**), 4 *Elemental Domains* (Hydro, Anemo, Geo, Dendro × Electro), *Archon Quests & Commissions*, serta penutup **"Ad Astra Abyssosque!"**
-- **⚡ Pixel Office Diorama & 🌱 Cozy Digital Garden**: Maskot chibi bertunas, meja coding + kopi berasap, rak server ber-LED kedip, pot tunas, dan tanaman gantung
-- **💻 Cozy Lo-Fi Terminal (`neofetch`)**: Kartu *Adventurer Handbook* bergaya Catppuccin (`neofetch --adventurer-handbook`) + heading CLI
-- **🍱 Modern Bento Grid**: 4 kartu *Elemental Domain* modern + ikon `skillicons.dev`
-- **🌿 Botanical Soft Waves**: Gelombang lembut organik di banner & footer, otomatis mendukung **GitHub Dark & Light Mode**
+Desain manga profil **Luwes IT** menampilkan engineer Indonesia dan Stand bernama *Bloom*. Ilustrasi sampul dan penutup berada di `assets/luwes-stand-cover.webp` dan `assets/luwes-stand-epilogue.webp`. Panel informasi menggunakan SVG dengan versi terang dan gelap.
 
 ## 1. Buat Special Profile Repository di GitHub
 1. Login ke GitHub dengan akun **`luwes-it`**.
@@ -22,7 +17,7 @@ Jalankan perintah berikut di terminal dari dalam folder proyek ini:
 git init
 git branch -M main
 git add .
-git commit -m "feat: Genshin-inspired fantasy RPG + pixel office, terminal & bento GitHub profile"
+git commit -m "feat: Bloom manga profile"
 git remote add origin https://github.com/luwes-it/luwes-it.git
 git push -u origin main
 ```
@@ -36,6 +31,6 @@ Agar animasi ular kontribusi (*Contribution Snake*) muncul dan ter-update otomat
 5. Tunggu sekitar 30–60 detik hingga selesai (centang hijau). Branch `output` akan otomatis dibuat dan animasi Snake langsung tampil di profil!
 
 ## 4. Kustomisasi Lanjutan
-- **Archon Quests & Commissions**: Setelah Anda mempublikasikan repository proyek, ubah link, deskripsi, dan bar `AR EXP` pada bagian `## ✦ $ git log --commissions` di `README.md`.
-- **Battle Chronicle & Top Elements**: Statistik bahasa pemrograman akan otomatis terisi setelah Anda mempublikasikan repository publik pertama.
-- **Dark Mode & Light Mode**: Semua 10 aset SVG (`banner`, `neofetch`, `bento-lab`, `divider`, `footer`) serta Contribution Snake sudah mendukung perpindahan tema GitHub secara otomatis.
+- **Project Files**: Setelah Anda mempublikasikan repository proyek, ubah link, deskripsi, dan bar `Progress` pada bagian `## Project Files` di `README.md`.
+- **Contribution Record**: Statistik bahasa pemrograman akan otomatis terisi setelah Anda mempublikasikan repository publik pertama.
+- **Dark Mode & Light Mode**: Panel `neofetch`, `bento-lab`, `divider`, serta Contribution Snake sudah mendukung perpindahan tema GitHub secara otomatis.

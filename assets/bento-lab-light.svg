@@ -1,54 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 294" width="880" height="294">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="434" viewBox="0 0 880 434" role="img" aria-labelledby="title">
+  <title id="title">Luwes Inovasi Mandiri Solutions</title>
   <defs>
     <style>
-      .mono { font-family: 'Courier New', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .small { font-family: 'Courier New', monospace; font-weight: bold; letter-spacing: 1px; }
+      .display { font-family: Georgia, 'Times New Roman', serif; font-weight: bold; font-style: italic; }
+      .body { font-family: Arial, Helvetica, sans-serif; }
     </style>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7">
+      <path d="M-2 2L2 -2M0 7L7 0M5 9L9 5" stroke="#4ADE80" stroke-width="2"/>
+    </pattern>
   </defs>
-  <rect x="0" y="0" width="880" height="294" rx="10" fill="#F8FAFC" stroke="#C69749" stroke-width="1.5"/>
-  
-  <g>
-    <rect x="16" y="16" width="416" height="124" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
-    <rect x="16" y="28" width="4" height="100" rx="2" fill="#0284C7"/>
-    <line x1="378" y1="38" x2="400" y2="50" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="400" y1="50" x2="418" y2="40" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="418" y1="40" x2="408" y2="64" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><polygon points="378.0,33.8 379.3,36.7 382.2,38.0 379.3,39.3 378.0,42.2 376.7,39.3 373.8,38.0 376.7,36.7" fill="#0284C7" shape-rendering="geometricPrecision"/><polygon points="400.0,45.8 401.3,48.7 404.2,50.0 401.3,51.3 400.0,54.2 398.7,51.3 395.8,50.0 398.7,48.7" fill="#0284C7" shape-rendering="geometricPrecision"/><polygon points="418.0,35.8 419.3,38.7 422.2,40.0 419.3,41.3 418.0,44.2 416.7,41.3 413.8,40.0 416.7,38.7" fill="#0284C7" shape-rendering="geometricPrecision"/><polygon points="408.0,59.8 409.3,62.7 412.2,64.0 409.3,65.3 408.0,68.2 406.7,65.3 403.8,64.0 406.7,62.7" fill="#0284C7" shape-rendering="geometricPrecision"/>
-    <rect x="34" y="30" width="190" height="17" rx="3" fill="#E0F2FE"/>
-    <text x="42" y="42" class="mono" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#0284C7" letter-spacing="0.5">✦ HYDRO DOMAIN • FRONTEND DESK</text>
-    <text x="34" y="67" class="sans" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1E293B">Web Platforms &amp; Fluid Portals</text>
-    <text x="34" y="85" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">Adaptive apps, dashboards &amp; design systems</text>
-    <text x="34" y="99" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">flowing cleanly across every screen size.</text>
-    <rect x="34" y="110" width="63" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="41" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0284C7">Next.js</text><rect x="103" y="110" width="49" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="110" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0284C7">React</text><rect x="158" y="110" width="84" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="165" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0284C7">TypeScript</text><rect x="248" y="110" width="63" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="255" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0284C7">Laravel</text><rect x="317" y="110" width="70" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="324" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0284C7">Tailwind</text>
+  <g transform="translate(4 4)">
+    <rect width="430" height="137" fill="#EFF6FF" stroke="#0E1324" stroke-width="3"/>
+    <path d="M0 0H430V29H0Z" fill="#1B2542"/>
+    <path d="M345 0H352L342 29H335Z" fill="#F5D78E"/>
+    <path d="M353 0H430V29H344Z" fill="url(#hatch)"/>
+    <text class="small" x="14" y="20" font-size="14" fill="#F5D78E">HYDROLOGY &amp; METEOROLOGY</text>
+    <text class="display" x="13" y="68" font-size="32" fill="#0E1324">Water and weather</text>
+    <text class="body" x="14" y="92" font-size="14" fill="#0E1324">Measure water levels, rainfall, and local weather conditions.</text>
+    <path d="M14 104H415" fill="none" stroke="#0E1324"/>
+    <text class="body" x="14" y="126" font-size="14" fill="#1C2E4A">AWLR · ARR · AWS · Synoch offline logger</text>
   </g>
-  <g>
-    <rect x="448" y="16" width="416" height="124" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
-    <rect x="448" y="28" width="4" height="100" rx="2" fill="#0F766E"/>
-    <line x1="806" y1="44" x2="826" y2="36" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="826" y1="36" x2="846" y2="50" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="846" y1="50" x2="822" y2="62" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><polygon points="806.0,39.8 807.3,42.7 810.2,44.0 807.3,45.3 806.0,48.2 804.7,45.3 801.8,44.0 804.7,42.7" fill="#0F766E" shape-rendering="geometricPrecision"/><polygon points="826.0,31.8 827.3,34.7 830.2,36.0 827.3,37.3 826.0,40.2 824.7,37.3 821.8,36.0 824.7,34.7" fill="#0F766E" shape-rendering="geometricPrecision"/><polygon points="846.0,45.8 847.3,48.7 850.2,50.0 847.3,51.3 846.0,54.2 844.7,51.3 841.8,50.0 844.7,48.7" fill="#0F766E" shape-rendering="geometricPrecision"/><polygon points="822.0,57.8 823.3,60.7 826.2,62.0 823.3,63.3 822.0,66.2 820.7,63.3 817.8,62.0 820.7,60.7" fill="#0F766E" shape-rendering="geometricPrecision"/>
-    <rect x="466" y="30" width="190" height="17" rx="3" fill="#CCFBF1"/>
-    <text x="474" y="42" class="mono" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#0F766E" letter-spacing="0.5">✦ ANEMO DOMAIN • MOBILE STUDIO</text>
-    <text x="466" y="67" class="sans" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1E293B">Swift Cross-Platform Mobile</text>
-    <text x="466" y="85" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">Breezy Android &amp; iOS apps engineered for</text>
-    <text x="466" y="99" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">field teams, offline sync &amp; crisp UX.</text>
-    <rect x="466" y="110" width="63" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="473" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0F766E">Flutter</text><rect x="535" y="110" width="42" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="542" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0F766E">Dart</text><rect x="583" y="110" width="98" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="590" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0F766E">React Native</text><rect x="687" y="110" width="56" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="694" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0F766E">Kotlin</text><rect x="749" y="110" width="70" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="756" y="122" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#0F766E">Firebase</text>
+  <g transform="translate(444 4)">
+    <rect width="430" height="137" fill="#EFF6FF" stroke="#0E1324" stroke-width="3"/>
+    <path d="M0 0H430V29H0Z" fill="#1B2542"/>
+    <path d="M345 0H352L342 29H335Z" fill="#F5D78E"/>
+    <path d="M353 0H430V29H344Z" fill="url(#hatch)"/>
+    <text class="small" x="14" y="20" font-size="14" fill="#F5D78E">DISASTER RISK REDUCTION</text>
+    <text class="display" x="13" y="68" font-size="32" fill="#0E1324">Early warning</text>
+    <text class="body" x="14" y="92" font-size="14" fill="#0E1324">Monitor rising water and slope movement for signs of danger.</text>
+    <path d="M14 104H415" fill="none" stroke="#0E1324"/>
+    <text class="body" x="14" y="126" font-size="14" fill="#1C2E4A">Flood alerts · Landslide alerts</text>
   </g>
-  <g>
-    <rect x="16" y="154" width="416" height="124" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
-    <rect x="16" y="166" width="4" height="100" rx="2" fill="#B45309"/>
-    <line x1="380" y1="178" x2="402" y2="176" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="402" y1="176" x2="418" y2="192" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="418" y1="192" x2="394" y2="200" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><polygon points="380.0,173.8 381.3,176.7 384.2,178.0 381.3,179.3 380.0,182.2 378.7,179.3 375.8,178.0 378.7,176.7" fill="#B45309" shape-rendering="geometricPrecision"/><polygon points="402.0,171.8 403.3,174.7 406.2,176.0 403.3,177.3 402.0,180.2 400.7,177.3 397.8,176.0 400.7,174.7" fill="#B45309" shape-rendering="geometricPrecision"/><polygon points="418.0,187.8 419.3,190.7 422.2,192.0 419.3,193.3 418.0,196.2 416.7,193.3 413.8,192.0 416.7,190.7" fill="#B45309" shape-rendering="geometricPrecision"/><polygon points="394.0,195.8 395.3,198.7 398.2,200.0 395.3,201.3 394.0,204.2 392.7,201.3 389.8,200.0 392.7,198.7" fill="#B45309" shape-rendering="geometricPrecision"/>
-    <rect x="34" y="168" width="166" height="17" rx="3" fill="#FEF3C7"/>
-    <text x="42" y="180" class="mono" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#B45309" letter-spacing="0.5">✦ GEO DOMAIN • SERVER ROOM</text>
-    <text x="34" y="205" class="sans" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1E293B">Rock-Solid Backend &amp; DevOps</text>
-    <text x="34" y="223" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">Unbreakable APIs, relational data modeling,</text>
-    <text x="34" y="237" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">Docker stacks, Linux servers &amp; CI/CD.</text>
-    <rect x="34" y="248" width="28" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="41" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#B45309">Go</text><rect x="68" y="248" width="56" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="75" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#B45309">Python</text><rect x="130" y="248" width="84" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="137" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#B45309">PostgreSQL</text><rect x="220" y="248" width="56" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="227" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#B45309">Docker</text><rect x="282" y="248" width="49" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="289" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#B45309">Nginx</text>
+  <g transform="translate(4 148)">
+    <rect width="430" height="137" fill="#EFF6FF" stroke="#0E1324" stroke-width="3"/>
+    <path d="M0 0H430V29H0Z" fill="#1B2542"/>
+    <path d="M345 0H352L342 29H335Z" fill="#F5D78E"/>
+    <path d="M353 0H430V29H344Z" fill="url(#hatch)"/>
+    <text class="small" x="14" y="20" font-size="14" fill="#F5D78E">INFRASTRUCTURE</text>
+    <text class="display" x="13" y="68" font-size="32" fill="#0E1324">Structural monitoring</text>
+    <text class="body" x="14" y="92" font-size="14" fill="#0E1324">Track vibration and tilt to plan structural inspections.</text>
+    <path d="M14 104H415" fill="none" stroke="#0E1324"/>
+    <text class="body" x="14" y="126" font-size="14" fill="#1C2E4A">Structural Health Monitoring (SHM)</text>
   </g>
-  <g>
-    <rect x="448" y="154" width="416" height="124" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
-    <rect x="448" y="166" width="4" height="100" rx="2" fill="#15803D"/>
-    <line x1="808" y1="188" x2="828" y2="176" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="828" y1="176" x2="848" y2="182" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><line x1="848" y1="182" x2="838" y2="202" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2,2"/><polygon points="808.0,183.8 809.3,186.7 812.2,188.0 809.3,189.3 808.0,192.2 806.7,189.3 803.8,188.0 806.7,186.7" fill="#15803D" shape-rendering="geometricPrecision"/><polygon points="828.0,171.8 829.3,174.7 832.2,176.0 829.3,177.3 828.0,180.2 826.7,177.3 823.8,176.0 826.7,174.7" fill="#15803D" shape-rendering="geometricPrecision"/><polygon points="848.0,177.8 849.3,180.7 852.2,182.0 849.3,183.3 848.0,186.2 846.7,183.3 843.8,182.0 846.7,180.7" fill="#15803D" shape-rendering="geometricPrecision"/><polygon points="838.0,197.8 839.3,200.7 842.2,202.0 839.3,203.3 838.0,206.2 836.7,203.3 833.8,202.0 836.7,200.7" fill="#15803D" shape-rendering="geometricPrecision"/>
-    <rect x="466" y="168" width="208" height="17" rx="3" fill="#DCFCE7"/>
-    <text x="474" y="180" class="mono" font-family="Courier New, monospace" font-size="9.5" font-weight="700" fill="#15803D" letter-spacing="0.5">✦ DENDRO x ELECTRO • AI &amp; IOT LAB</text>
-    <text x="466" y="205" class="sans" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1E293B">Living ERP, IoT &amp; AI Automation</text>
-    <text x="466" y="223" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">Catalyzing enterprise ERP, IoT telemetry &amp;</text>
-    <text x="466" y="237" class="mono" font-family="Courier New, monospace" font-size="11" fill="#64748B">smart AI workflows that scale organically.</text>
-    <rect x="466" y="248" width="35" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="473" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#15803D">ERP</text><rect x="507" y="248" width="35" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="514" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#15803D">IoT</text><rect x="548" y="248" width="77" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="555" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#15803D">AI Agents</text><rect x="631" y="248" width="84" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="638" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#15803D">Automation</text><rect x="721" y="248" width="42" height="18" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="728" y="260" class="mono" font-family="Courier New, monospace" font-size="10" font-weight="700" fill="#15803D">APIs</text>
+  <g transform="translate(444 148)">
+    <rect width="430" height="137" fill="#EFF6FF" stroke="#0E1324" stroke-width="3"/>
+    <path d="M0 0H430V29H0Z" fill="#1B2542"/>
+    <path d="M345 0H352L342 29H335Z" fill="#F5D78E"/>
+    <path d="M353 0H430V29H344Z" fill="url(#hatch)"/>
+    <text class="small" x="14" y="20" font-size="14" fill="#F5D78E">SURVEYING &amp; COASTAL WATERS</text>
+    <text class="display" x="13" y="68" font-size="32" fill="#0E1324">Geospatial mapping</text>
+    <text class="body" x="14" y="92" font-size="14" fill="#0E1324">Locate survey points and map shallow-water depths.</text>
+    <path d="M14 104H415" fill="none" stroke="#0E1324"/>
+    <text class="body" x="14" y="126" font-size="14" fill="#1C2E4A">GNSS RTK · CORS · Shallow Water Mapper</text>
+  </g>
+  <g transform="translate(4 292)">
+    <rect width="430" height="137" fill="#EFF6FF" stroke="#0E1324" stroke-width="3"/>
+    <path d="M0 0H430V29H0Z" fill="#1B2542"/>
+    <path d="M345 0H352L342 29H335Z" fill="#F5D78E"/>
+    <path d="M353 0H430V29H344Z" fill="url(#hatch)"/>
+    <text class="small" x="14" y="20" font-size="14" fill="#F5D78E">INDUSTRIAL OPERATIONS</text>
+    <text class="display" x="13" y="68" font-size="32" fill="#0E1324">SCADA and telemetry</text>
+    <text class="body" x="14" y="92" font-size="14" fill="#0E1324">Monitor machinery, tank levels, and alarms from a control room.</text>
+    <path d="M14 104H415" fill="none" stroke="#0E1324"/>
+    <text class="body" x="14" y="126" font-size="14" fill="#1C2E4A">SCADA · Machine monitoring · Crude palm oil tanks</text>
+  </g>
+  <g transform="translate(444 292)">
+    <rect width="430" height="137" fill="#EFF6FF" stroke="#0E1324" stroke-width="3"/>
+    <path d="M0 0H430V29H0Z" fill="#1B2542"/>
+    <path d="M345 0H352L342 29H335Z" fill="#F5D78E"/>
+    <path d="M353 0H430V29H344Z" fill="url(#hatch)"/>
+    <text class="small" x="14" y="20" font-size="14" fill="#F5D78E">ENVIRONMENT &amp; AGRICULTURE</text>
+    <text class="display" x="13" y="68" font-size="32" fill="#0E1324">Precision agriculture</text>
+    <text class="body" x="14" y="92" font-size="14" fill="#0E1324">Use soil moisture and local weather data to schedule irrigation.</text>
+    <path d="M14 104H415" fill="none" stroke="#0E1324"/>
+    <text class="body" x="14" y="126" font-size="14" fill="#1C2E4A">GoAgri · Soil moisture sensors · Weather data</text>
   </g>
 </svg>
