@@ -132,16 +132,6 @@ Luwes also integrates custom systems, digitizes operational processes, and maint
 <br />
 
 <div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=luwes-it&bg_color=161D33&color=F5D78E&line=4ADE80&point=F5D78E&area=true&area_color=2F855A&hide_border=false&custom_title=Luwes%20IT%20Contribution%20Activity"
-    alt="Luwes IT Contribution Activity Graph"
-    width="96%"
-  />
-</div>
-
-<br />
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luwes-it/luwes-it/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luwes-it/luwes-it/output/github-contribution-grid-snake.svg" />
